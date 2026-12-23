@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "replacementkey": "niveavapor",
+  "name": "红茶 · 氤氲",
+  "group": "colorize",
+  "passes": [
+    {
+      "material": "materials/effects/niveavapor.json"
+    }
+  ],
+  "dependencies": [
+    "materials/effects/niveavapor.json",
+    "shaders/effects/niveavapor.frag",
+    "shaders/effects/niveavapor.vert"
+  ]
+}

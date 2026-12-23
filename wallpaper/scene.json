@@ -1,0 +1,317 @@
+{
+  "camera": {
+    "center": "0.00000 0.00000 -1.00000",
+    "eye": "0.00000 0.00000 0.00000",
+    "up": "0.00000 1.00000 0.00000"
+  },
+  "general": {
+    "ambientcolor": "0.30000 0.30000 0.30000",
+    "bloom": false,
+    "bloomhdrfeather": 0.1,
+    "bloomhdriterations": 8,
+    "bloomhdrscatter": 1.619,
+    "bloomhdrstrength": 2,
+    "bloomhdrthreshold": 1,
+    "bloomstrength": 2,
+    "bloomthreshold": 0.64999998,
+    "bloomtint": "1.00000 1.00000 1.00000",
+    "camerafade": true,
+    "cameraparallax": true,
+    "cameraparallaxamount": 0.5,
+    "cameraparallaxdelay": 0.1,
+    "cameraparallaxmouseinfluence": {
+      "user": "parallaxstrength",
+      "value": 0.35
+    },
+    "camerapreview": true,
+    "camerashake": false,
+    "camerashakeamplitude": 0.5,
+    "camerashakeroughness": 1,
+    "camerashakespeed": 3,
+    "clearcolor": "0.70000 0.70000 0.70000",
+    "clearenabled": true,
+    "farz": 10000,
+    "fov": 50,
+    "gravitydirection": "0.00000 -1.00000 0.00000",
+    "gravitystrength": 1,
+    "hdr": false,
+    "nearz": 0.0099999998,
+    "orthogonalprojection": {
+      "height": 1600,
+      "width": 2560
+    },
+    "perspectiveoverridefov": 90,
+    "skylightcolor": "0.30000 0.30000 0.30000",
+    "winddirection": "0.70700 0.70700 0.00000",
+    "windenabled": false,
+    "windstrength": 1,
+    "zoom": 1
+  },
+  "objects": [
+    {
+      "disablepropagation": false,
+      "effects": [
+        {
+          "file": "effects/niveaafternoon/effect.json",
+          "name": "圆窗散射、地面窗纹与局部细节",
+          "visible": true,
+          "passes": [
+            {
+              "constantshadervalues": {
+                "nvangle": {
+                  "user": "nvangle",
+                  "value": 52
+                },
+                "nvspread": {
+                  "user": "nvspread",
+                  "value": 34
+                },
+                "nvpower": {
+                  "user": "nvpower",
+                  "value": 88
+                },
+                "nvflame": {
+                  "user": "nvflame",
+                  "value": 100
+                },
+                "nvglint": {
+                  "user": "nvglint",
+                  "value": 100
+                },
+                "nvdust": {
+                  "user": "nvdust",
+                  "value": 45
+                },
+                "nvmaster": {
+                  "user": "nvmaster",
+                  "value": 100
+                },
+                "nveyes": {
+                  "value": 1,
+                  "script": "'use strict';\nexport function applyUserProperties(p){if(p.hasOwnProperty('nveyes'))thisObject.nveyes=p.nveyes?1:0;}\n"
+                },
+                "nvblinkms": {
+                  "value": 1800,
+                  "user": "nvblinkms"
+                },
+                "nviris": {
+                  "value": 38,
+                  "user": "nviris"
+                },
+                "nvbreath": {
+                  "value": 1,
+                  "script": "'use strict';\nexport function applyUserProperties(p){if(p.hasOwnProperty('nvbreath'))thisObject.nvbreath=p.nvbreath?1:0;}\n"
+                },
+                "nvlift": {
+                  "value": 100,
+                  "user": "nvlift"
+                },
+                "nvhair": {
+                  "value": 1,
+                  "script": "'use strict';\nexport function applyUserProperties(p){if(p.hasOwnProperty('nvhair'))thisObject.nvhair=p.nvhair?1:0;}\n"
+                },
+                "nvsway": {
+                  "value": 100,
+                  "user": "nvsway"
+                },
+                "nvtempo": {
+                  "value": 100,
+                  "user": "nvtempo"
+                }
+              },
+              "textures": [
+                null,
+                "afternoon/v2",
+                "afternoon/occlusion",
+                "afternoon/spectrum",
+                "afternoon/portrait"
+              ]
+            }
+          ]
+        },
+        {
+          "file": "effects/depthparallax/effect.json",
+          "name": "",
+          "passes": [
+            {
+              "constantshadervalues": {
+                "center": 0.5,
+                "scale": "1 1",
+                "sens": {
+                  "user": "parallaxperspective",
+                  "value": 0.25
+                },
+                "zoom": {
+                  "user": "parallaxzoom",
+                  "value": 0.95
+                }
+              },
+              "textures": [
+                null,
+                "quickeffects/background_depth"
+              ]
+            }
+          ],
+          "visible": true
+        }
+      ],
+      "image": "models/quickeffects/background.json",
+      "name": "王立大图书馆 · 精修原画",
+      "origin": "1280.00000 800.00000 0.00000",
+      "parallaxDepth": "0.00000 0.00000",
+      "size": "2560.00000 1600.00000"
+    },
+    {
+      "name": "红茶 · 氤氲",
+      "origin": "1280.00000 800.00000 0.00000",
+      "shape": "quad",
+      "parallaxDepth": "0.00000 0.00000",
+      "castshadow": false,
+      "disablepropagation": false,
+      "effects": [
+        {
+          "file": "effects/niveavapor/effect.json",
+          "name": "杯口热气",
+          "visible": true,
+          "passes": [
+            {
+              "combos": {
+                "DIRECTDRAW": 1
+              },
+              "constantshadervalues": {
+                "teaamount": {
+                  "user": "nvsteam",
+                  "value": 150
+                },
+                "teaspeed": {
+                  "user": "teaspeed",
+                  "value": 100
+                },
+                "teamist": {
+                  "user": "teamist",
+                  "value": 105
+                },
+                "teamaster": {
+                  "user": "nvmaster",
+                  "value": 100
+                },
+                "teazoom": {
+                  "user": "parallaxzoom",
+                  "value": 0.95
+                },
+                "teapersp": {
+                  "user": "parallaxperspective",
+                  "value": 0.25
+                },
+                "teasize": {
+                  "user": "teasize",
+                  "value": 150
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "angles": "0.000 0.000 0.000",
+      "disablepropagation": false,
+      "instanceoverride": {
+        "colorn": {
+          "user": "dustmotescolor",
+          "value": "0.99216 0.97647 0.69804"
+        },
+        "count": {
+          "user": "dustmotescount",
+          "value": 1
+        },
+        "size": {
+          "user": "dustmotessize",
+          "value": 1
+        }
+      },
+      "name": "全馆浮尘",
+      "origin": "1280.00000 800.00000 0.00000",
+      "parallaxDepth": "0.15 0.15",
+      "particle": "particles/presets/dust_motes_0.json",
+      "qfx": "dustmotes",
+      "scale": "1.53115 1.53115 1.53115",
+      "solid": true,
+      "visible": {
+        "value": true,
+        "script": "export function applyUserProperties(p){if(p.hasOwnProperty('nvmaster'))thisLayer.visible=p.nvmaster>0;}\n"
+      }
+    },
+    {
+      "castshadow": false,
+      "disablepropagation": false,
+      "effects": [
+        {
+          "file": "effects/lightshafts/effect.json",
+          "name": "",
+          "passes": [
+            {
+              "combos": {
+                "DIRECTDRAW": 1,
+                "RAYCORNER": 1,
+                "RAYMODE": 2,
+                "RENDERING": 1
+              },
+              "constantshadervalues": {
+                "colorastart": "1 1 1",
+                "colorend": "0.43529411764705883 0.8862745098039215 1",
+                "colorwexponent": {
+                  "script": "export { applyLightDensity as applyUserProperties } from 'quickeffects';\n",
+                  "value": 1
+                },
+                "colorwintensity": {
+                  "value": 0.4,
+                  "script": "'use strict';\nlet amount=0.4,master=100,rose=88;\nexport function applyUserProperties(changed) {\n if(changed.hasOwnProperty('lightintensity'))amount=changed.lightintensity;\n if(changed.hasOwnProperty('nvmaster'))master=changed.nvmaster;\n if(changed.hasOwnProperty('nvpower'))rose=changed.nvpower;\n thisObject.colorwintensity=amount*master*rose/8800;\n}\n"
+                },
+                "noiseamount": 0.33000001,
+                "noisescale": 0.85,
+                "point0": "-0.20 -0.20",
+                "point1": "1.20 -0.20",
+                "point2": "1.20 1.20",
+                "point3": "-0.20 1.20",
+                "rayfeather": "0.22 0.1",
+                "rayradius": 0.15,
+                "rayscale": "0.4 1.01",
+                "raysmoothness": 0.54,
+                "rayspeed": 0.38999999,
+                "castangle": {
+                  "user": "nvangle",
+                  "value": 52
+                },
+                "castpersp": {
+                  "user": "parallaxperspective",
+                  "value": 0.25
+                },
+                "castzoom": {
+                  "user": "parallaxzoom",
+                  "value": 0.95
+                },
+                "castmotion": {
+                  "user": "castmotion",
+                  "value": 100
+                },
+                "castscale": {
+                  "user": "castscale",
+                  "value": 100
+                }
+              }
+            }
+          ],
+          "qfx": "lightshafts",
+          "visible": true
+        }
+      ],
+      "name": "圆形彩窗 · 原生动态光束",
+      "origin": "1280.00000 800.00000 0.00000",
+      "parallaxDepth": "0.15 0.15",
+      "qfx": "lightshafts",
+      "shape": "quad"
+    }
+  ],
+  "version": 5
+}

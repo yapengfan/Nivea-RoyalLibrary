@@ -1,0 +1,320 @@
+{
+  "file": "scene.json",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.51373 0.44314 0.40784"
+      },
+      "parallaxstrength": {
+        "fraction": true,
+        "index": 0,
+        "max": 1,
+        "min": -1,
+        "order": 101,
+        "precision": 2,
+        "step": 0.05,
+        "text": "视差强度",
+        "type": "slider",
+        "value": 0.35
+      },
+      "parallaxperspective": {
+        "fraction": true,
+        "index": 0,
+        "max": 1,
+        "min": -1,
+        "order": 102,
+        "precision": 2,
+        "step": 0.05,
+        "text": "视差透视",
+        "type": "slider",
+        "value": 0.25
+      },
+      "parallaxzoom": {
+        "fraction": true,
+        "index": 0,
+        "max": 1.5,
+        "min": 0.5,
+        "order": 103,
+        "precision": 2,
+        "step": 0.05,
+        "text": "视差缩放",
+        "type": "slider",
+        "value": 0.95
+      },
+      "nvangle": {
+        "order": 201,
+        "index": 0,
+        "type": "slider",
+        "text": "入射角",
+        "min": 18,
+        "max": 78,
+        "step": 1,
+        "value": 52,
+        "editable": true
+      },
+      "nvspread": {
+        "order": 202,
+        "index": 1,
+        "type": "slider",
+        "text": "窗纹与散射扩散角",
+        "min": 0,
+        "max": 56,
+        "step": 1,
+        "value": 34,
+        "editable": true
+      },
+      "nvpower": {
+        "order": 203,
+        "index": 2,
+        "type": "slider",
+        "text": "圆窗总亮度",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 88,
+        "editable": true
+      },
+      "nvsteam": {
+        "order": 205,
+        "index": 4,
+        "type": "slider",
+        "text": "茶气浓度",
+        "min": 0,
+        "max": 230,
+        "step": 1,
+        "value": 150,
+        "editable": true
+      },
+      "nvflame": {
+        "order": 206,
+        "index": 5,
+        "type": "slider",
+        "text": "吊灯烛光",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 100,
+        "editable": true
+      },
+      "nvglint": {
+        "order": 207,
+        "index": 6,
+        "type": "slider",
+        "text": "铜环反光",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 100,
+        "editable": true
+      },
+      "nvdust": {
+        "order": 208,
+        "index": 7,
+        "type": "slider",
+        "text": "圆窗光中细尘",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 45,
+        "editable": true
+      },
+      "nvmaster": {
+        "order": 209,
+        "index": 8,
+        "type": "slider",
+        "text": "环境效果总强度",
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "value": 100,
+        "editable": true
+      },
+      "lightdensity": {
+        "fraction": true,
+        "index": 1,
+        "max": 2,
+        "min": 0,
+        "order": 302,
+        "precision": 2,
+        "step": 0.1,
+        "text": "光束密度",
+        "type": "slider",
+        "value": 1.4
+      },
+      "lightintensity": {
+        "fraction": true,
+        "index": 0,
+        "max": 3,
+        "min": 0,
+        "order": 301,
+        "precision": 2,
+        "step": 0.1,
+        "text": "光束亮度",
+        "type": "slider",
+        "value": 0.4
+      },
+      "castmotion": {
+        "order": 303,
+        "type": "slider",
+        "text": "光束反向视差",
+        "min": 0,
+        "max": 150,
+        "value": 100,
+        "step": 1,
+        "editable": true
+      },
+      "castscale": {
+        "order": 304,
+        "type": "slider",
+        "text": "光束等比尺寸",
+        "min": 50,
+        "max": 150,
+        "value": 100,
+        "step": 1,
+        "editable": true
+      },
+      "dustmotescount": {
+        "fraction": true,
+        "index": 0,
+        "max": 2,
+        "min": 0,
+        "order": 701,
+        "precision": 2,
+        "step": 0.1,
+        "text": "全馆浮尘密度",
+        "type": "slider",
+        "value": 2
+      },
+      "dustmotessize": {
+        "fraction": true,
+        "index": 1,
+        "max": 2,
+        "min": 0,
+        "order": 702,
+        "precision": 2,
+        "step": 0.1,
+        "text": "全馆浮尘大小",
+        "type": "slider",
+        "value": 2
+      },
+      "dustmotescolor": {
+        "index": 2,
+        "order": 703,
+        "text": "全馆浮尘颜色",
+        "type": "color",
+        "value": "0.99216 0.97647 0.69804"
+      },
+      "teaspeed": {
+        "order": 212,
+        "type": "slider",
+        "text": "茶气流速",
+        "min": 0,
+        "max": 180,
+        "value": 100,
+        "step": 1,
+        "editable": true
+      },
+      "teamist": {
+        "order": 213,
+        "type": "slider",
+        "text": "茶气晕开",
+        "min": 0,
+        "max": 150,
+        "value": 105,
+        "step": 1,
+        "editable": true
+      },
+      "teasize": {
+        "order": 211,
+        "type": "slider",
+        "text": "茶气大小（%）",
+        "min": 75,
+        "max": 180,
+        "value": 150,
+        "step": 1,
+        "editable": true
+      },
+      "nvportrait": {
+        "order": 800,
+        "type": "text",
+        "text": "<b>人物微动态</b>",
+        "value": ""
+      },
+      "nveyes": {
+        "order": 801,
+        "type": "bool",
+        "text": "眼睛 · 慢眨眼",
+        "value": true
+      },
+      "nvblinkms": {
+        "order": 802,
+        "type": "slider",
+        "text": "眨眼时长（毫秒）",
+        "value": 1800,
+        "step": 50,
+        "min": 350,
+        "max": 2000,
+        "editable": true
+      },
+      "nviris": {
+        "order": 803,
+        "type": "slider",
+        "text": "虹膜微光",
+        "value": 38,
+        "step": 1,
+        "min": 0,
+        "max": 100,
+        "editable": true
+      },
+      "nvbreath": {
+        "order": 804,
+        "type": "bool",
+        "text": "呼吸",
+        "value": true
+      },
+      "nvlift": {
+        "order": 805,
+        "type": "slider",
+        "text": "呼吸幅度（%）",
+        "value": 100,
+        "step": 1,
+        "min": 0,
+        "max": 125,
+        "editable": true
+      },
+      "nvhair": {
+        "order": 806,
+        "type": "bool",
+        "text": "发丝",
+        "value": true
+      },
+      "nvsway": {
+        "order": 807,
+        "type": "slider",
+        "text": "发丝幅度（%）",
+        "value": 100,
+        "step": 1,
+        "min": 0,
+        "max": 125,
+        "editable": true
+      },
+      "nvtempo": {
+        "order": 808,
+        "type": "slider",
+        "text": "呼吸与发丝速度（%）",
+        "value": 100,
+        "step": 5,
+        "min": 60,
+        "max": 150,
+        "editable": true
+      }
+    }
+  },
+  "preview": "preview.jpg",
+  "title": "妮薇娅 · 王立大图书馆 · 午后  |  V0.2 · 慢动作增强版",
+  "type": "scene",
+  "description": "圆窗 HD · 茶气 150% · 慢眨眼、深呼吸与银发起伏 · 2560 × 1600"
+}

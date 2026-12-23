@@ -1,0 +1,20 @@
+{
+  "name": "王立大图书馆 · 午后",
+  "version": 1,
+  "group": "colorize",
+  "replacementkey": "niveaafternoon",
+  "passes": [
+    {
+      "material": "materials/effects/niveaafternoon.json"
+    }
+  ],
+  "dependencies": [
+    "materials/effects/niveaafternoon.json",
+    "shaders/effects/niveaafternoon.frag",
+    "shaders/effects/niveaafternoon.vert",
+    "materials/afternoon/v2.tex",
+    "materials/afternoon/occlusion.tex",
+    "materials/afternoon/spectrum.tex",
+    "materials/afternoon/portrait.tex"
+  ]
+}

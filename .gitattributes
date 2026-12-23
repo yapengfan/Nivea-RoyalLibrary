@@ -1,0 +1,3 @@
+wallpaper/** -text
+*.jpg binary
+*.md text eol=lf
