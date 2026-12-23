@@ -2,7 +2,7 @@
 
 **Nivea · An Afternoon at the Royal Library**  ·  Wallpaper Engine  ·  2560 × 1600  ·  16∶10
 
-[下载 V0.2 壁纸](https://github.com/yapengfan/Nivea-RoyalLibrary/releases/download/v0.2/Nivea-RoyalLibrary-V0.2-Rose-HD-Slow.zip)　·　[20 秒全景](https://github.com/yapengfan/Nivea-RoyalLibrary/releases/download/v0.2/RoyalLibrary-20s.webm)　·　[25 秒人物近景](https://github.com/yapengfan/Nivea-RoyalLibrary/releases/download/v0.2/Nivea-25s.webm)
+[Steam 创意工坊订阅](https://steamcommunity.com/sharedfiles/filedetails/?id=3861697863)　·　[下载 V0.2.1 壁纸](https://github.com/yapengfan/Nivea-RoyalLibrary/releases/download/v0.2.1/Nivea-RoyalLibrary-V0.2-Rose-HD-Slow.zip)　·　[20 秒全景](https://github.com/yapengfan/Nivea-RoyalLibrary/releases/download/v0.2.1/RoyalLibrary-20s.webm)　·　[25 秒人物近景](https://github.com/yapengfan/Nivea-RoyalLibrary/releases/download/v0.2.1/Nivea-25s.webm)
 
 ![银发的妮薇娅坐在图书馆二楼的书桌旁，圆形彩窗投下的光落在楼梯与书页之间](docs/afternoon.jpg)
 
@@ -13,10 +13,10 @@
 需要 Windows 版 [Wallpaper Engine](https://store.steampowered.com/app/431960/Wallpaper_Engine/)。
 
 1. 从上方下载壁纸 ZIP，将内容完整解压到一个单独的文件夹。保留 `project.json` 和 `scene.json` 旁边的所有子目录。
-2. 在 Wallpaper Engine 中选择「打开壁纸」→「打开离线壁纸」，选择该文件夹里的 `project.json`。也可将整个文件夹放到 Wallpaper Engine 安装目录的 `projects/myprojects/` 下，在「已安装」中打开。
+2. 将整个文件夹放到 Wallpaper Engine 安装目录的 `projects/myprojects/` 下。启动 Wallpaper Engine，在「已安装」中打开这张壁纸。
 3. 在右侧属性里调节光线、浮尘、茶气和人物动作。画面按 16∶10 构图，其他比例的屏幕可按需调整对齐方式。
 
-## V0.2 · 慢动作增强版
+## V0.2.1 · 慢动作增强版
 
 | 动作 | 默认表现 |
 | --- | --- |
@@ -29,7 +29,7 @@
 
 ## 工程
 
-[wallpaper/](wallpaper/) 是可编辑的原生场景。下载仓库后直接使用这个目录即可。要修改场景，请先复制一份工程，再从壁纸编辑器打开。
+[wallpaper/](wallpaper/) 是可编辑的原生场景。下载仓库后直接使用这个目录即可。要修改场景，请先复制一份工程，再从壁纸编辑器打开。V0.2.1 让编辑器保存时保留全部四张自定义贴图，画面和动作与 V0.2 一致。
 
 - [场景图层与属性绑定](wallpaper/scene.json) · [用户设置](wallpaper/project.json)
 - [眼睑、头发、呼吸与环境光](wallpaper/shaders/effects/niveaafternoon.frag) · [圆窗光束](wallpaper/shaders/effects/lightshafts.vert) · [茶气](wallpaper/shaders/effects/niveavapor.frag)
@@ -38,5 +38,5 @@
 
 ## English
 
-Download the [wallpaper ZIP](https://github.com/yapengfan/Nivea-RoyalLibrary/releases/download/v0.2/Nivea-RoyalLibrary-V0.2-Rose-HD-Slow.zip), extract it into a separate folder and open `project.json` in Wallpaper Engine for Windows. If you cloned this repository, open `wallpaper/project.json`. The scene includes mouse parallax, light from the rose window, floating dust, tea steam and adjustable character motion. The illustration uses AI-assisted generation and retouching.
+Download the [wallpaper ZIP](https://github.com/yapengfan/Nivea-RoyalLibrary/releases/download/v0.2.1/Nivea-RoyalLibrary-V0.2-Rose-HD-Slow.zip), extract it into a separate folder and open `project.json` in Wallpaper Engine for Windows. If you cloned this repository, open `wallpaper/project.json`. The scene includes mouse parallax, light from the rose window, floating dust, tea steam and adjustable character motion. The illustration uses AI-assisted generation and retouching.
 

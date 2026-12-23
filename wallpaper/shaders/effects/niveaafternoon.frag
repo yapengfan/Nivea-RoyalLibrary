@@ -1,7 +1,7 @@
 uniform sampler2D g_Texture0; // {"material":"framebuffer","label":"ui_editor_properties_framebuffer","hidden":true}
-uniform sampler2D g_Texture1; // {"material":"cache","label":"V2","default":"afternoon/v2","hidden":true}
-uniform sampler2D g_Texture2; // {"material":"visibility","label":"Occlusion","default":"afternoon/occlusion","hidden":true}
-uniform sampler2D g_Texture3; // {"material":"spectrum","label":"Spectrum","default":"afternoon/spectrum","hidden":true}
+uniform sampler2D g_Texture1; // {"label":"V2"}
+uniform sampler2D g_Texture2; // {"label":"Occlusion"}
+uniform sampler2D g_Texture3; // {"label":"Spectrum"}
 uniform float g_Time;
 varying vec2 v_TexCoord;
 uniform float g_NvAngle; // {"material":"nvangle","label":"入射角","default":52,"range":[18,78]}
@@ -130,7 +130,7 @@ vec3 addDetails(vec3 lit, vec2 p, vec3 shafts, float time, float flameAmt, float
 // parallax material: the engine computes a single ray intersection for them.
 float nvGauss(float x) {return exp(-0.5*x*x);}
 
-uniform sampler2D g_Texture4; // {"material":"portrait","label":"人物微动态","default":"util/black","hidden":true}
+uniform sampler2D g_Texture4; // {"label":"Portrait"}
 uniform float g_NvEyes; // {"material":"nveyes","label":"眼睛 · 慢眨眼","default":1,"range":[0,1]}
 uniform float g_NvBlinkMs; // {"material":"nvblinkms","label":"眨眼时长（毫秒）","default":1800,"range":[350,2000]}
 uniform float g_NvIris; // {"material":"nviris","label":"虹膜微光","default":38,"range":[0,100]}
